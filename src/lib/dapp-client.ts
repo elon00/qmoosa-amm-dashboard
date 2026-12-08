@@ -277,4 +277,8 @@ export class DappClient {
 
     throw new Error(`TRANSACTION_RECEIPT_TIMEOUT: Exceeded ${timeoutMs}ms waiting for ${txHash}`);
   }
+
+  public getStateCacheInstance(): DappStateCache {
+    return this.stateCache;
+  }
 }

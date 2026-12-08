@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_amm_dashboard_reentrancy_blocked
+#print axioms qmoosa_amm_dashboard_underpaid_rejected
+#print axioms qmoosa_amm_dashboard_zero_owner_rejected
+#print axioms qmoosa_amm_dashboard_mint_preserves_cap
+#print axioms qmoosa_amm_dashboard_mint_conserves_supply_diff
+end LeanVerify
